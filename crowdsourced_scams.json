@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rep-101",
+    "companyName": "Apex Global Tech Solutions Pvt Ltd (Fake Clone)",
+    "domain": "apexglobal-careers-india.xyz",
+    "cinNumber": "U72900MH2025PTC000000",
+    "scamType": "Registration / Laptop Security Fee Scam",
+    "amountDemanded": "₹1,499",
+    "description": "Sent fake internship offer letter on WhatsApp asking ₹1,499 refundable security deposit for MacBook dispatch.",
+    "upvotes": 48,
+    "verifiedScam": true,
+    "reportedAt": "2026-11-18"
+  },
+  {
+    "id": "rep-102",
+    "companyName": "CodeSpark Internships Hub",
+    "domain": "codespark-intern.online",
+    "cinNumber": "NOT_REGISTERED",
+    "scamType": "Paid Training Certificate Trap",
+    "amountDemanded": "₹999",
+    "description": "Promises guaranteed ₹25,000/mo stipend after paying ₹999 for mandatory training kit.",
+    "upvotes": 73,
+    "verifiedScam": true,
+    "reportedAt": "2026-12-02"
+  },
+  {
+    "id": "rep-103",
+    "companyName": "TCS / Infosys HR WhatsApp Impersonation",
+    "domain": "gmail.com",
+    "cinNumber": "IMPERSONATION",
+    "scamType": "Free Email Domain Recruiter Fraud",
+    "amountDemanded": "₹2,500",
+    "description": "Recruiter messaging from tcs.hr.hiring2026@gmail.com demanding interview slot confirmation fee.",
+    "upvotes": 112,
+    "verifiedScam": true,
+    "reportedAt": "2026-12-10"
+  }
+]
