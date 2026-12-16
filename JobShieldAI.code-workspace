@@ -1,0 +1,23 @@
+{
+  "folders": [
+    {
+      "name": "JobShield AI (Root)",
+      "path": "."
+    },
+    {
+      "name": "Backend (Node + Express + SQLite + PDF/AI)",
+      "path": "backend"
+    },
+    {
+      "name": "Frontend (React + Vite + Tailwind)",
+      "path": "frontend"
+    }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "files.exclude": {
+      "**/.git": true,
+      "**/node_modules": true
+    }
+  }
+}
